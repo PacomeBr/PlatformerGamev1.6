@@ -33,5 +33,5 @@ Un jeu de plateforme 2D développé en Python avec la bibliothèque **Pygame**.
 
 1. Clone le dépôt :
    ```bash
-   git clone [https://github.com/](https://github.com/)[ton-pseudo]/[nom-du-depot].git
-   cd [nom-du-depot]
+   git clone https://github.com/PacomeBr/PlatformerGamev1.6.git
+   cd PlatformerGamev1.6
