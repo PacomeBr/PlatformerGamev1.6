@@ -24,7 +24,7 @@ Un jeu de plateforme 2D développé en Python avec la bibliothèque **Pygame**.
 ### Option 1 : Version exécutable (Windows) — *Sans installation*
 1. Télécharge la dernière version depuis l'onglet **[Releases](../../releases)**.
 2. Extrais le fichier `.zip`.
-3. Double-clique sur `MonPlatformer.exe` pour jouer.
+3. Double-clique sur `Alien-Bit.exe`  (`PlatformerGamev1.6\dist\Alien-Bit`) pour jouer.
 
 
 ### Option 2 : Lancer depuis le code source
