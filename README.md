@@ -2,7 +2,7 @@
 
 Un jeu de plateforme 2D développé en Python avec la bibliothèque **Pygame**.
 
-![Screenshot du jeu](assets/screenshot.png) *(Optionnel : ajoute une capture d'écran de ton jeu et adapte le chemin)*
+![Screenshot du jeu](assets/screenshot.png)
 
 ## Fonctionnalités
 
