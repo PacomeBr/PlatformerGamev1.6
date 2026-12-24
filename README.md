@@ -1,4 +1,4 @@
-# [Nom de ton jeu]
+# Alien-Bit
 
 Un jeu de plateforme 2D développé en Python avec la bibliothèque **Pygame**.
 
